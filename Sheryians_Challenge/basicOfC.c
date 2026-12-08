@@ -2,7 +2,7 @@
 /*  printf is used to print output on the screen  
     Format specifier:-
     %d or %i for integers(4)
-    %s for strings/characters(1)
+    %s/%c for strings/characters(1)
     %ld or %li for long integers(8)
     %f for float values(4)
     %Lf for long float or double values(8)
